@@ -79,5 +79,21 @@ public class YouTubeAutomationTest {
         // Test that driver is properly initialized
         WebDriver driver = automation.getDriver();
         assertNotNull(driver);
+
+    }
+    @Test
+    void testDriverInitialization6() {
+        // Test that driver is properly initialized
+        WebDriver driver = automation.getDriver();
+        assertNotNull(driver);
+
+    }
+
+    @Test
+    void testDriverInitialization7() {
+        // Test that driver is properly initialized
+        WebDriver driver = automation.getDriver();
+        assertNotNull(driver);
+
     }
 }
